@@ -2,6 +2,19 @@
 
 An editorial portfolio website and café management demo built with Next.js App Router, React, TypeScript and Tailwind CSS.
 
+## Website preview
+
+<table>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/AtulSwain/Cafe-Website_one/main/public/images/maison-hero.webp" alt="Maison Verde café hero and pastry photography" width="100%"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/AtulSwain/Cafe-Website_one/main/public/images/maison-interior.webp" alt="Warm Maison Verde café interior" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>The Maison Verde pâtisserie</sub></td>
+    <td align="center"><sub>A welcoming café interior</sub></td>
+  </tr>
+</table>
+
 ## Run locally
 
 1. Install Node.js 20 or newer.
